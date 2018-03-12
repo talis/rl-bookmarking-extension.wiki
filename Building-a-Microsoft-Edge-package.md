@@ -19,7 +19,7 @@ The steps to get a package are:
 
 At this point, it's worth pausing to note that from here the understanding the process, especially as it pertains specific institutions, is far less clear, so the following might change quite a bit as we gain clarity.
 
-11. In MSGExtensionName\edgeextension\manifest\appxmanifest.xml, change the `Identity[Name]` and `Identity[Publisher]` attributes, as well as the `Properties\PublisherDisplayName` values to the appropriate values as supplied by your enterprise Windows app store, or... possibly via ActiveDirectory values?  See: https://github.com/pwa-builder/manifoldjs-edgeextension#validate-appxmanifestxml-and-assets
+11. In MSGExtensionName\edgeextension\manifest\appxmanifest.xml, change the `Identity[Name]` and `Identity[Publisher]` attributes, as well as the `Properties\PublisherDisplayName` value to the appropriate values as supplied by your enterprise Windows app store, or... possibly via ActiveDirectory values?  See: https://github.com/pwa-builder/manifoldjs-edgeextension#validate-appxmanifestxml-and-assets
 1. Build the AppX package with `manifoldjs -l debug -p edgeextension package .\MSGextensionName\edgeextension\manifest\`
 1. If you are able to submit applications to your enterprise Windows store, that *may* be all you need to do.  Otherwise, you'll need to sign the package.
 1. If you have a certificate you can sign the request with, use that, otherwise (for testing purposes) you'll need to [use a self-signed certificate](https://docs.microsoft.com/en-us/windows/uwp/packaging/create-certificate-package-signing).
